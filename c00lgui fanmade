@@ -1,0 +1,269 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 14 | Scripts: 4 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.ScreenGui.Frame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["Style"] = Enum.FrameStyle.RobloxRound;
+G2L["2"]["Size"] = UDim2.new(0, 484, 0, 348);
+G2L["2"]["Position"] = UDim2.new(-0.00007, 0, 0.43358, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame
+G2L["3"] = Instance.new("Frame", G2L["2"]);
+G2L["3"]["BorderSizePixel"] = 0;
+G2L["3"]["BackgroundColor3"] = Color3.fromRGB(226, 0, 8);
+G2L["3"]["Size"] = UDim2.new(0, 432, 0, 51);
+G2L["3"]["Position"] = UDim2.new(0.0311, 0, -0.00054, 0);
+G2L["3"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3"]["BackgroundTransparency"] = 0.5;
+
+
+-- StarterGui.ScreenGui.Frame.Frame.TextLabel
+G2L["4"] = Instance.new("TextLabel", G2L["3"]);
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["TextSize"] = 52;
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["BackgroundTransparency"] = 1;
+G2L["4"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["Text"] = [[c00lgui]];
+G2L["4"]["Position"] = UDim2.new(0.27546, 0, 0.01961, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.FlyButton
+G2L["5"] = Instance.new("TextButton", G2L["3"]);
+G2L["5"]["TextWrapped"] = true;
+G2L["5"]["TextSize"] = 34;
+G2L["5"]["TextScaled"] = true;
+G2L["5"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["5"]["FontFace"] = Font.new([[rbxasset://fonts/families/Kalam.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5"]["BackgroundTransparency"] = 0.4;
+G2L["5"]["Size"] = UDim2.new(0.4692, 0, 1.03415, 0);
+G2L["5"]["BorderColor3"] = Color3.fromRGB(28, 43, 54);
+G2L["5"]["Text"] = [[Fly]];
+G2L["5"]["Name"] = [[FlyButton]];
+G2L["5"]["Position"] = UDim2.new(0.59784, 0, 1.91069, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.FlyButton.FlyButtonScript
+G2L["6"] = Instance.new("LocalScript", G2L["5"]);
+G2L["6"]["Name"] = [[FlyButtonScript]];
+
+
+-- StarterGui.ScreenGui.Frame.Frame.AddSpeedButton
+G2L["7"] = Instance.new("TextButton", G2L["3"]);
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["TextSize"] = 53;
+G2L["7"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/Kalam.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7"]["BackgroundTransparency"] = 0.45;
+G2L["7"]["Size"] = UDim2.new(0.4687, 0, 1.39364, 0);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["Text"] = [[Change Speed]];
+G2L["7"]["Name"] = [[AddSpeedButton]];
+G2L["7"]["Position"] = UDim2.new(0.59784, 0, 3.36981, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.AddSpeedButton.LocalScript
+G2L["8"] = Instance.new("LocalScript", G2L["7"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Frame.AddSpeedButton.UIStroke
+G2L["9"] = Instance.new("UIStroke", G2L["7"]);
+G2L["9"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+G2L["9"]["Color"] = Color3.fromRGB(255, 0, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.#
+G2L["a"] = Instance.new("TextButton", G2L["3"]);
+G2L["a"]["TextWrapped"] = true;
+G2L["a"]["BorderSizePixel"] = 2;
+G2L["a"]["TextSize"] = 14;
+G2L["a"]["TextScaled"] = true;
+G2L["a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 5);
+G2L["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/PatrickHand.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["a"]["BackgroundTransparency"] = 0.5;
+G2L["a"]["Size"] = UDim2.new(0, 174, 0, 70);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["a"]["Text"] = [[c00lsky]];
+G2L["a"]["Name"] = [[#]];
+G2L["a"]["Position"] = UDim2.new(-0.05324, 0, 3.36981, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.#.LocalScript
+G2L["b"] = Instance.new("LocalScript", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Frame.#
+G2L["c"] = Instance.new("TextButton", G2L["3"]);
+G2L["c"]["TextWrapped"] = true;
+G2L["c"]["RichText"] = true;
+G2L["c"]["BorderSizePixel"] = 2;
+G2L["c"]["TextSize"] = 14;
+G2L["c"]["TextScaled"] = true;
+G2L["c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 5);
+G2L["c"]["FontFace"] = Font.new([[rbxasset://fonts/families/PatrickHand.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["c"]["BackgroundTransparency"] = 0.45;
+G2L["c"]["Size"] = UDim2.new(0, 178, 0, 53);
+G2L["c"]["BorderColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["c"]["Text"] = [[Decal spam]];
+G2L["c"]["Name"] = [[#]];
+G2L["c"]["Position"] = UDim2.new(-0.05395, 0, 1.90196, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.#.LocalScript
+G2L["d"] = Instance.new("LocalScript", G2L["c"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.ImageLabel
+G2L["e"] = Instance.new("ImageLabel", G2L["2"]);
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["e"]["Image"] = [[rbxassetid://113683131806910]];
+G2L["e"]["Size"] = UDim2.new(0, 277, 0, 257);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["BackgroundTransparency"] = 1;
+G2L["e"]["Position"] = UDim2.new(0.53617, 0, -0.56995, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Frame.FlyButton.FlyButtonScript
+local function C_6()
+local script = G2L["6"];
+	local isFlying = false
+	local camera = workspace.CurrentCamera
+	local char = game.Players.LocalPlayer.Character
+	local hrp = char:WaitForChild("HumanoidRootPart")
+	
+	local bodyPos = Instance.new("BodyPosition")
+	bodyPos.MaxForce = Vector3.new()
+	bodyPos.D = 100
+	bodyPos.P = 1000
+	bodyPos.Parent = hrp
+	
+	local bodyGyro = Instance.new("BodyGyro")
+	bodyGyro.MaxTorque = Vector3.new()
+	bodyGyro.D = 10
+	bodyGyro.Parent = hrp
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		isFlying = not isFlying
+	end)
+	
+	script.Parent.MouseButton2Click:Connect(function()
+		isFlying = false
+	end)
+	
+	game:GetService("RunService").RenderStepped:Connect(function()
+		if isFlying then
+			bodyPos.MaxForce = Vector3.new(math.huge, math.huge,math)
+			bodyGyro.MaxTorque = Vector3.new(math.huge, math.huge, math.huge)
+			bodyPos.Position = hrp.Position +((hrp.Position - camera.CFrame.Position).Unit * 10)
+			bodyGyro.CFrame = CFrame.new(camera.CFrame.Position, hrp.Position)
+		else
+			bodyPos.MaxForce = Vector3.new()
+			bodyGyro.MaxTorque = Vector3.new()
+		end
+	end)
+end;
+task.spawn(C_6);
+-- StarterGui.ScreenGui.Frame.Frame.AddSpeedButton.LocalScript
+local function C_8()
+local script = G2L["8"];
+	local player = game.Players.LocalPlayer
+	local button = script.Parent
+	
+	local speedMultiplier = 2 -- Change this value to adjust the speed increase
+	
+	button.MouseButton1Click:Connect(function()
+		-- Check if the player's character exists and is humanoid
+		local character = player.Character
+		if character and character:FindFirstChild("Humanoid") then
+			local humanoid = character.Humanoid
+	
+			-- Increase the player's speed
+			humanoid.WalkSpeed = humanoid.WalkSpeed * speedMultiplier
+		end
+	end)
+	
+end;
+task.spawn(C_8);
+-- StarterGui.ScreenGui.Frame.Frame.#.LocalScript
+local function C_b()
+local script = G2L["b"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local lighting = game:GetService("Lighting")
+	
+		-- Remove existing Sky if any
+		for _, obj in pairs(lighting:GetChildren()) do
+			if obj:IsA("Sky") then
+				obj:Destroy()
+			end
+		end
+	
+		-- Create new Skybox
+		local sky = Instance.new("Sky")
+		sky.SkyboxBk = "rbxassetid://158118263"
+		sky.SkyboxDn = "rbxassetid://158118263"
+		sky.SkyboxFt = "rbxassetid://158118263"
+		sky.SkyboxLf = "rbxassetid://158118263"
+		sky.SkyboxRt = "rbxassetid://158118263"
+		sky.SkyboxUp = "rbxassetid://158118263"
+		sky.Parent = lighting
+	end)
+	
+end;
+task.spawn(C_b);
+-- StarterGui.ScreenGui.Frame.Frame.#.LocalScript
+local function C_d()
+local script = G2L["d"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local imageId = "rbxassetid://158118263"
+		local faces = {"Top", "Bottom", "Front", "Back", "Left", "Right"}
+	
+		for _, part in pairs(workspace:GetDescendants()) do
+			if part:IsA("BasePart") then
+				for _, face in pairs(faces) do
+					local decal = Instance.new("Decal")
+					decal.Face = Enum.NormalId[face]
+					decal.Texture = imageId
+					decal.Parent = part
+				end
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_d);
+
+return G2L["1"], require;
